@@ -1,0 +1,72 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  background: #18233c;
+  color: white;
+}
+
+header {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  z-index: 2;
+  text-shadow: 2px 2px 5px black;
+}
+
+header h1 {
+  color: #ff65b5;
+  font-size: 32px;
+  margin-bottom: 0;
+}
+
+header p {
+  margin-top: 3px;
+}
+
+#game {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
+
+.hud {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  z-index: 2;
+  background: #111b30dd;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  gap: 20px;
+}
+
+.controls {
+  position: absolute;
+  bottom: 15px;
+  left: 20px;
+  z-index: 2;
+  background: #111b30dd;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+button {
+  background: #ff65b5;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #ff9bd0;
+}
